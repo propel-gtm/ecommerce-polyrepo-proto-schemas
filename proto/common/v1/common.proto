@@ -41,7 +41,7 @@ message PaginationResponse {
 // Aligned with Google's google.type.Money standard for consistency.
 message Money {
   // ISO 4217 currency code (e.g., "USD", "EUR", "GBP").
-  string currency_code = 1;
+  string currency = 1;
 
   // Amount in the smallest currency unit (e.g., cents for USD).
   // For USD $19.99, this would be 1999.
